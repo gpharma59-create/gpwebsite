@@ -10,10 +10,12 @@ import Gallery from "@/components/gallery"
 import Research from "@/components/research"
 import Contact from "@/components/contact"
 import Footer from "@/components/footer"
+import SEOOptimization from "@/components/seo-optimization"
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-background">
+      <SEOOptimization />
       <Header />
       <Hero />
       <About />

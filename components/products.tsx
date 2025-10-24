@@ -86,7 +86,6 @@ export default function Products() {
                     <CardTitle className="text-lg">{product.name}</CardTitle>
                     <CardDescription className="text-primary font-semibold">{product.category}</CardDescription>
                   </div>
-                  <span className="text-lg font-bold text-secondary">{product.price}</span>
                 </div>
               </CardHeader>
               <CardContent>
@@ -98,7 +97,7 @@ export default function Products() {
                     </p>
                   ))}
                 </div>
-                <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">Know More</Button>
+                {/* <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">Know More</Button> */}
               </CardContent>
             </Card>
           ))}
