@@ -3,7 +3,7 @@ import { ArrowRight, ShieldCheck, Activity, Users } from "lucide-react"
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-gradient-to-br from-slate-50 via-white to-blue-50">
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-white max-w-7xl mx-auto">
       {/* Abstract Background Shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-[20%] -right-[10%] w-[70vh] h-[70vh] rounded-full  blur-3xl" />
