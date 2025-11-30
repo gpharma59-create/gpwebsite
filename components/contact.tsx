@@ -192,55 +192,7 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl p-12 border border-border">
-          <h3 className="text-2xl font-bold text-foreground mb-8 text-center">Other Ways to Connect</h3>
-          <div className="grid md:grid-cols-3 gap-8">
-            <Card className="border-0 bg-gradient-to-br from-blue-50 to-green-50 text-center">
-              <CardHeader>
-                <Users className="w-8 h-8 text-primary mx-auto mb-2" />
-                <CardTitle className="text-lg">Bulk Orders</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Special pricing and dedicated support for veterinary clinics, farms, and distributors.
-                </p>
-                <Button variant="outline" className="w-full bg-transparent">
-                  Inquire Now
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="border-0 bg-gradient-to-br from-blue-50 to-green-50 text-center">
-              <CardHeader>
-                <Mail className="w-8 h-8 text-secondary mx-auto mb-2" />
-                <CardTitle className="text-lg">Newsletter</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Subscribe to get updates on new products, veterinary tips, and special offers.
-                </p>
-                <Button variant="outline" className="w-full bg-transparent">
-                  Subscribe
-                </Button>
-              </CardContent>
-            </Card>
-
-            <Card className="border-0 bg-gradient-to-br from-blue-50 to-green-50 text-center">
-              <CardHeader>
-                <Phone className="w-8 h-8 text-accent mx-auto mb-2" />
-                <CardTitle className="text-lg">WhatsApp Support</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground mb-4">
-                  Quick support and product information via WhatsApp messaging.
-                </p>
-                <Button variant="outline" className="w-full bg-transparent">
-                  Chat Now
-                </Button>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
+   
       </div>
     </section>
   )

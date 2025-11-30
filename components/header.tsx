@@ -13,10 +13,10 @@ export default function Header() {
         <div className="flex items-center gap-2">
           <Link href="/" aria-label="GP Pharma - Home">
             <img
-              src="/placeholder-logo.svg"
+              src="/logo.jpg"
               alt="GP Pharma Logo - Leading Veterinary Pharmaceutical Company"
               className="h-12 object-contain"
-              width="48"
+              width="108"
               height="48"
             />
           </Link>

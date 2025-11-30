@@ -25,7 +25,6 @@ export default function Home() {
       <WhyChoose />
       <Research />
       <Testimonials />
-      <Gallery />
       <Contact />
       <Footer />
     </main>

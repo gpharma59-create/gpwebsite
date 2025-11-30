@@ -136,46 +136,8 @@ export default function Footer() {
 
           {/* Social Media */}
           <div>
-            <h4 className="font-semibold mb-4 text-white">Follow Us</h4>
-            <div className="flex gap-3 mb-6">
-              <a
-                href="https://facebook.com/gppharma"
-                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-primary transition-colors"
-                aria-label="Follow GP Pharma on Facebook"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Facebook size={20} aria-hidden="true" />
-              </a>
-              <a
-                href="https://twitter.com/gppharma"
-                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-secondary transition-colors"
-                aria-label="Follow GP Pharma on Twitter"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Twitter size={20} aria-hidden="true" />
-              </a>
-              <a
-                href="https://linkedin.com/company/gppharma"
-                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent transition-colors"
-                aria-label="Follow GP Pharma on LinkedIn"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Linkedin size={20} aria-hidden="true" />
-              </a>
-              <a
-                href="https://instagram.com/gppharma"
-                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-primary transition-colors"
-                aria-label="Follow GP Pharma on Instagram"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Instagram size={20} aria-hidden="true" />
-              </a>
-            </div>
-            <p className="text-xs text-white/60">Subscribe to our newsletter for veterinary health updates and product offers</p>
+            
+            <p className="text-xs text-white/60">Your trusted partner in veterinary health and animal wellness.</p>
           </div>
         </div>
 
@@ -191,9 +153,7 @@ export default function Footer() {
               <Link href="/terms-of-service" className="hover:text-white transition-colors">
                 Terms of Service
               </Link>
-              <Link href="/sitemap.xml" className="hover:text-white transition-colors">
-                Sitemap
-              </Link>
+           
               <Link href="/contact" className="hover:text-white transition-colors">
                 Contact Us
               </Link>
